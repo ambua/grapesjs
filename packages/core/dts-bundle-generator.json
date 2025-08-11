@@ -1,0 +1,28 @@
+{
+  "compilationOptions": {
+    "followSymlinks": true,
+    "preferredConfigPath": "./tsconfig.json"
+  },
+  "entries": [
+    {
+      "filePath": "./dist/index.d.ts",
+      "outFile": "./dist/grapesjs-global.d.ts",
+      "failOnClass": false,
+      "noCheck": false,
+      "libraries": {
+        "allowedTypesLibraries": ["jquery", "underscore"],
+        "importedLibraries": ["jquery", "underscore"],
+        "inlinedLibraries": ["backbone"]
+      },
+      "output": {
+        "inlineDeclareGlobals": true,
+        "sortNodes": false,
+        "umdModuleName": "grapesjs",
+        "inlineDeclareExternals": true,
+        "noBanner": true,
+        "respectPreserveConstEnum": false,
+        "exportReferencedTypes": false
+      }
+    }
+  ]
+}
